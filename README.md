@@ -13,6 +13,6 @@ It answers one question: how long does a build take when the one before it has a
 | 5 | [bd84a5423](https://github.com/weiran/Hackers/commit/bd84a54239f5664ebfc18a077288eb4dbf36de9d) Fix embedded browser external open |
 | 6 | [b60c50c52](https://github.com/weiran/Hackers/commit/b60c50c527fdf38a48b24cfeb56831247b1b2453) Prevent post pill counts from wrapping |
 
-On GitHub a [cache step made for Xcode](https://github.com/irgaly/xcode-cache) keeps the build files between jobs. XenoBox keeps them by itself, so the step is skipped there. The commits, the Xcode version (26.6) and the build commands are the same.
+On GitHub a [cache step made for Xcode](https://github.com/irgaly/xcode-cache) keeps the build files between jobs. XenoBox keeps them by itself, so its workflow, xenobox.yml, has the same steps without that one. The commits, the Xcode version (26.6) and the build commands are the same.
 
 The app belongs to its authors. Its code is on the [master](https://github.com/xenobox-dev/benchmark-hackers/tree/master) branch, unchanged.
