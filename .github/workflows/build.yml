@@ -55,6 +55,10 @@ jobs:
         with:
           key: build-${{ github.run_id }}
           restore-keys: build-
+          # By default the packages are found by the contents of Package.resolved. Xcode changes that file while it builds,
+          # so the next build would miss them and compile every package again
+          swiftpm-cache-key: packages-${{ github.run_id }}
+          swiftpm-cache-restore-keys: packages-
       - name: Resolve Swift packages
         run: |
           xcodebuild -resolvePackageDependencies -project Hackers.xcodeproj -scheme Hackers $OPTIONS > "$RUNNER_TEMP/resolve.log" 2>&1 || { tail -40 "$RUNNER_TEMP/resolve.log"; exit 1; }
