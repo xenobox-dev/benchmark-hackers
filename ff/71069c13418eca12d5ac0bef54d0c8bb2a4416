@@ -1,0 +1,19 @@
+.github/workflows/build.yml
+  s_4d891f03c023c6::t_9716e4314f7c4f 51-56,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff71069c13418eca12d5ac0bef54d0c8bb2a4416",
+  "prompts": {},
+  "sessions": {
+    "s_4d891f03c023c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9e78166-9f2c-4477-aa92-286e38231f20",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "XenoBox <help@xenobox.dev>"
+    }
+  }
+}
